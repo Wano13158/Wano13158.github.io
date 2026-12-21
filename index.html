@@ -266,7 +266,7 @@
 
     .gallery {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(220px, 280px));
       gap: 12px;
     }
 
@@ -286,8 +286,7 @@
       display: block;
       width: 100%;
       height: auto;
-      max-height: 560px;
-      object-fit: cover;
+      object-fit: contain;
     }
 
     footer {
