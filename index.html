@@ -264,6 +264,21 @@
       font-weight: 600;
     }
 
+    .meme-wrap {
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid var(--outline);
+      background: var(--surface-high);
+    }
+
+    .meme-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 560px;
+      object-fit: contain;
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
@@ -397,6 +412,12 @@
         <span class="chip">Arduino / ESP32</span>
         <span class="chip">OpenGL</span>
         <span class="chip">Docker</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="meme-wrap">
+        <img class="meme-img" src="best-decision.jpg" alt="Meeting you was the best decision of my life" loading="lazy" />
       </div>
     </section>
 
