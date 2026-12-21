@@ -266,8 +266,9 @@
 
     .gallery {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 280px));
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
       gap: 12px;
+      align-items: start;
     }
 
     .meme-wrap {
@@ -433,6 +434,12 @@
       <div class="gallery">
         <figure class="meme-wrap">
           <img class="meme-img" src="best-decision.jpg" alt="Meeting you was the best decision of my life" loading="lazy" />
+        </figure>
+        <figure class="meme-wrap">
+          <img class="meme-img" src="meme-plush-1.jpg" alt="Plush meme 1" loading="lazy" />
+        </figure>
+        <figure class="meme-wrap">
+          <img class="meme-img" src="meme-plush-2.jpg" alt="Plush meme 2" loading="lazy" />
         </figure>
       </div>
     </section>
